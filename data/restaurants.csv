@@ -1,0 +1,921 @@
+restaurant_id,city,cuisine,price_tier,onboarded_on
+R0001,Lahore,Cafe,2,2024-04-04
+R0002,Lahore,BBQ,1,2024-03-17
+R0003,Lahore,Desi,2,2024-05-09
+R0004,Lahore,Fast Food,2,2025-01-03
+R0005,Lahore,Cafe,2,2023-12-03
+R0006,Lahore,Biryani,1,2023-12-26
+R0007,Lahore,Pizza,1,2023-08-31
+R0008,Lahore,Healthy,1,2025-04-29
+R0009,Lahore,Fast Food,1,2023-07-03
+R0010,Lahore,Cafe,3,2024-10-01
+R0011,Lahore,Pizza,1,2025-06-16
+R0012,Lahore,Biryani,1,2023-02-22
+R0013,Lahore,Pizza,1,2024-04-06
+R0014,Lahore,BBQ,2,2025-05-31
+R0015,Lahore,Chinese,3,2024-04-26
+R0016,Lahore,Fast Food,3,2024-05-07
+R0017,Lahore,Fast Food,2,2023-11-18
+R0018,Lahore,Biryani,2,2025-01-06
+R0019,Lahore,Chinese,1,2023-04-03
+R0020,Lahore,Biryani,2,2024-01-28
+R0021,Lahore,Cafe,1,2023-03-06
+R0022,Lahore,Chinese,2,2023-11-22
+R0023,Lahore,Fast Food,2,2023-12-13
+R0024,Lahore,Chinese,1,2024-06-25
+R0025,Lahore,Cafe,1,2024-05-22
+R0026,Lahore,Biryani,2,2023-05-08
+R0027,Lahore,Chinese,2,2023-07-05
+R0028,Lahore,Chinese,1,2023-09-06
+R0029,Lahore,Fast Food,1,2024-01-27
+R0030,Lahore,Fast Food,2,2023-02-06
+R0031,Lahore,BBQ,3,2023-05-20
+R0032,Lahore,Chinese,3,2023-02-05
+R0033,Lahore,Fast Food,1,2024-09-18
+R0034,Lahore,BBQ,2,2023-03-19
+R0035,Lahore,Cafe,1,2023-09-25
+R0036,Lahore,Chinese,2,2024-03-07
+R0037,Lahore,Pizza,1,2025-04-06
+R0038,Lahore,Pizza,3,2024-05-20
+R0039,Lahore,Cafe,1,2023-10-31
+R0040,Lahore,Fast Food,2,2024-10-02
+R0041,Lahore,Biryani,1,2023-06-08
+R0042,Lahore,Fast Food,1,2023-03-03
+R0043,Lahore,Chinese,1,2024-10-10
+R0044,Lahore,Biryani,3,2023-08-31
+R0045,Lahore,Biryani,3,2025-06-27
+R0046,Lahore,Chinese,1,2024-12-04
+R0047,Lahore,Biryani,2,2025-01-22
+R0048,Lahore,Pizza,2,2024-04-21
+R0049,Lahore,Cafe,2,2023-07-23
+R0050,Lahore,Fast Food,1,2024-08-26
+R0051,Lahore,Fast Food,2,2023-02-26
+R0052,Lahore,Fast Food,1,2024-05-30
+R0053,Lahore,Biryani,3,2024-01-19
+R0054,Lahore,Cafe,1,2023-10-09
+R0055,Lahore,Cafe,1,2024-07-07
+R0056,Lahore,Cafe,3,2023-01-24
+R0057,Lahore,Fast Food,1,2023-12-24
+R0058,Lahore,Desi,2,2023-08-03
+R0059,Lahore,Fast Food,1,2025-05-31
+R0060,Lahore,Desi,2,2024-09-20
+R0061,Lahore,BBQ,1,2023-02-01
+R0062,Lahore,Biryani,2,2025-06-28
+R0063,Lahore,Chinese,2,2023-10-08
+R0064,Lahore,Healthy,2,2023-08-27
+R0065,Lahore,Chinese,3,2024-08-29
+R0066,Lahore,Fast Food,2,2023-11-13
+R0067,Lahore,Pizza,3,2025-06-29
+R0068,Lahore,Fast Food,1,2024-03-21
+R0069,Lahore,Chinese,1,2023-04-10
+R0070,Lahore,Cafe,3,2023-07-30
+R0071,Lahore,Desi,2,2025-05-19
+R0072,Lahore,BBQ,2,2023-11-13
+R0073,Lahore,Chinese,1,2023-09-02
+R0074,Lahore,Biryani,1,2024-06-17
+R0075,Lahore,Healthy,2,2025-02-14
+R0076,Lahore,Chinese,2,2023-01-15
+R0077,Lahore,Biryani,1,2025-03-08
+R0078,Lahore,Desi,2,2023-04-03
+R0079,Lahore,Fast Food,3,2023-06-03
+R0080,Lahore,Pizza,1,2024-03-16
+R0081,Lahore,Fast Food,2,2024-02-16
+R0082,Lahore,BBQ,2,2024-12-06
+R0083,Lahore,Biryani,2,2025-01-03
+R0084,Lahore,Cafe,1,2025-01-06
+R0085,Lahore,Desi,2,2024-06-19
+R0086,Lahore,Desi,2,2023-08-14
+R0087,Lahore,Fast Food,1,2024-04-02
+R0088,Lahore,Fast Food,2,2023-11-23
+R0089,Lahore,Healthy,1,2023-07-17
+R0090,Lahore,Biryani,2,2024-11-04
+R0091,Lahore,Desi,1,2023-08-12
+R0092,Lahore,Cafe,2,2024-01-23
+R0093,Lahore,Healthy,2,2023-05-28
+R0094,Lahore,Cafe,1,2023-07-12
+R0095,Lahore,Cafe,1,2024-05-05
+R0096,Lahore,BBQ,1,2024-05-25
+R0097,Lahore,Chinese,2,2023-12-19
+R0098,Lahore,Cafe,1,2023-05-31
+R0099,Lahore,Biryani,2,2024-08-18
+R0100,Lahore,Desi,1,2023-04-18
+R0101,Lahore,BBQ,1,2023-11-09
+R0102,Lahore,Pizza,2,2023-11-30
+R0103,Lahore,Healthy,1,2025-02-06
+R0104,Lahore,Fast Food,3,2025-03-21
+R0105,Lahore,Healthy,1,2025-04-28
+R0106,Lahore,Fast Food,2,2024-11-03
+R0107,Lahore,Biryani,1,2023-09-24
+R0108,Lahore,BBQ,3,2024-06-26
+R0109,Lahore,Desi,1,2025-04-03
+R0110,Lahore,Pizza,1,2023-02-26
+R0111,Lahore,Desi,3,2023-12-12
+R0112,Lahore,Healthy,3,2023-11-19
+R0113,Lahore,Desi,1,2024-03-23
+R0114,Lahore,BBQ,1,2023-12-30
+R0115,Lahore,Healthy,2,2023-10-02
+R0116,Lahore,BBQ,3,2023-04-02
+R0117,Lahore,BBQ,2,2023-09-03
+R0118,Lahore,BBQ,2,2023-10-10
+R0119,Lahore,Healthy,2,2023-11-07
+R0120,Lahore,Desi,1,2024-11-23
+R0121,Lahore,Cafe,1,2025-04-14
+R0122,Lahore,BBQ,1,2025-05-04
+R0123,Lahore,BBQ,1,2023-08-29
+R0124,Lahore,Biryani,2,2024-07-25
+R0125,Lahore,Pizza,1,2024-06-26
+R0126,Lahore,Chinese,1,2023-02-20
+R0127,Lahore,Pizza,3,2024-02-22
+R0128,Lahore,Fast Food,1,2023-03-24
+R0129,Lahore,Cafe,2,2024-12-25
+R0130,Lahore,Biryani,2,2023-04-25
+R0131,Lahore,Cafe,3,2024-09-11
+R0132,Lahore,BBQ,2,2023-01-18
+R0133,Lahore,Desi,3,2025-03-18
+R0134,Lahore,Pizza,1,2023-11-18
+R0135,Lahore,Fast Food,1,2024-12-31
+R0136,Lahore,Pizza,1,2023-03-18
+R0137,Lahore,Fast Food,1,2025-06-21
+R0138,Lahore,Pizza,1,2023-09-29
+R0139,Lahore,Fast Food,1,2023-04-02
+R0140,Lahore,Fast Food,1,2023-11-09
+R0141,Lahore,Desi,2,2024-07-21
+R0142,Lahore,BBQ,3,2023-01-15
+R0143,Lahore,Fast Food,2,2024-03-23
+R0144,Lahore,Desi,1,2023-06-30
+R0145,Lahore,BBQ,2,2024-08-12
+R0146,Lahore,Biryani,2,2025-01-11
+R0147,Lahore,Chinese,1,2023-08-06
+R0148,Lahore,Chinese,2,2023-10-04
+R0149,Lahore,Fast Food,2,2023-05-22
+R0150,Lahore,Fast Food,1,2025-06-18
+R0151,Lahore,Healthy,2,2023-11-13
+R0152,Lahore,Fast Food,1,2023-01-23
+R0153,Lahore,Chinese,2,2023-11-04
+R0154,Lahore,Chinese,1,2024-10-22
+R0155,Lahore,Cafe,1,2024-09-23
+R0156,Lahore,Chinese,2,2023-03-07
+R0157,Lahore,Chinese,1,2023-10-07
+R0158,Lahore,Chinese,1,2023-10-20
+R0159,Lahore,Biryani,3,2023-04-21
+R0160,Lahore,Biryani,1,2024-06-03
+R0161,Lahore,Fast Food,3,2023-10-09
+R0162,Lahore,Chinese,1,2024-09-03
+R0163,Lahore,Cafe,2,2023-09-20
+R0164,Lahore,Pizza,3,2025-01-26
+R0165,Lahore,BBQ,1,2024-07-24
+R0166,Lahore,BBQ,2,2025-04-08
+R0167,Lahore,Biryani,1,2023-05-20
+R0168,Lahore,Fast Food,3,2023-03-08
+R0169,Lahore,Healthy,1,2024-01-27
+R0170,Lahore,Desi,3,2024-01-13
+R0171,Lahore,Cafe,1,2023-01-16
+R0172,Lahore,BBQ,2,2023-05-09
+R0173,Lahore,Pizza,1,2023-12-02
+R0174,Lahore,Biryani,3,2024-01-10
+R0175,Lahore,Biryani,3,2024-02-08
+R0176,Lahore,Fast Food,2,2024-12-17
+R0177,Lahore,Biryani,1,2025-03-16
+R0178,Lahore,Desi,2,2024-06-10
+R0179,Lahore,Desi,2,2023-05-23
+R0180,Lahore,Chinese,1,2023-09-30
+R0181,Lahore,BBQ,2,2023-10-13
+R0182,Lahore,Fast Food,2,2023-09-10
+R0183,Lahore,Pizza,1,2023-07-26
+R0184,Lahore,Desi,2,2025-04-01
+R0185,Lahore,Biryani,2,2024-03-22
+R0186,Lahore,Biryani,2,2025-04-11
+R0187,Lahore,Pizza,2,2023-11-21
+R0188,Lahore,Desi,1,2023-10-25
+R0189,Lahore,Fast Food,3,2024-06-27
+R0190,Lahore,Pizza,1,2024-11-28
+R0191,Lahore,Fast Food,1,2024-03-25
+R0192,Lahore,Healthy,1,2024-03-16
+R0193,Lahore,Pizza,3,2023-03-07
+R0194,Lahore,Fast Food,2,2023-09-07
+R0195,Lahore,Pizza,1,2025-04-13
+R0196,Lahore,Pizza,2,2024-10-31
+R0197,Lahore,Fast Food,3,2023-04-17
+R0198,Lahore,Fast Food,2,2024-01-30
+R0199,Lahore,Fast Food,1,2023-10-12
+R0200,Lahore,Desi,2,2023-04-25
+R0201,Lahore,Healthy,1,2024-02-17
+R0202,Lahore,Healthy,1,2024-11-07
+R0203,Lahore,Fast Food,3,2023-11-10
+R0204,Lahore,Desi,1,2025-02-14
+R0205,Lahore,Desi,1,2025-06-25
+R0206,Lahore,Fast Food,3,2024-04-18
+R0207,Lahore,Cafe,1,2024-11-02
+R0208,Lahore,Desi,1,2024-05-27
+R0209,Lahore,Fast Food,2,2023-11-13
+R0210,Lahore,Healthy,2,2025-03-24
+R0211,Lahore,Desi,1,2025-05-05
+R0212,Lahore,Fast Food,2,2023-06-08
+R0213,Lahore,Biryani,1,2024-12-08
+R0214,Lahore,Healthy,1,2023-02-24
+R0215,Lahore,BBQ,2,2024-01-14
+R0216,Lahore,BBQ,1,2023-04-10
+R0217,Lahore,Healthy,3,2025-02-13
+R0218,Lahore,Fast Food,1,2023-10-04
+R0219,Lahore,Healthy,2,2024-05-29
+R0220,Lahore,Biryani,1,2023-04-29
+R0221,Lahore,Desi,1,2023-07-25
+R0222,Lahore,Healthy,2,2023-07-28
+R0223,Lahore,Cafe,1,2023-09-11
+R0224,Lahore,BBQ,1,2023-04-08
+R0225,Lahore,Pizza,3,2023-02-22
+R0226,Lahore,Chinese,2,2024-12-30
+R0227,Lahore,Cafe,2,2023-09-04
+R0228,Lahore,Desi,2,2024-10-05
+R0229,Lahore,Desi,3,2024-08-10
+R0230,Lahore,Chinese,1,2024-04-23
+R0231,Lahore,Biryani,2,2025-02-28
+R0232,Lahore,Cafe,1,2025-02-06
+R0233,Lahore,Desi,1,2024-09-24
+R0234,Lahore,BBQ,2,2023-10-03
+R0235,Lahore,Biryani,1,2024-02-06
+R0236,Lahore,Biryani,1,2023-05-30
+R0237,Lahore,Pizza,2,2025-02-20
+R0238,Lahore,Desi,2,2024-02-17
+R0239,Lahore,Desi,2,2025-04-26
+R0240,Lahore,Chinese,2,2025-02-22
+R0241,Lahore,Cafe,2,2023-03-06
+R0242,Lahore,Fast Food,3,2024-06-12
+R0243,Lahore,Biryani,2,2023-04-24
+R0244,Lahore,BBQ,1,2023-03-24
+R0245,Lahore,Healthy,3,2024-09-19
+R0246,Lahore,Desi,2,2024-02-03
+R0247,Lahore,Pizza,1,2023-05-20
+R0248,Lahore,BBQ,3,2024-12-13
+R0249,Lahore,Desi,1,2024-10-28
+R0250,Lahore,Fast Food,1,2024-11-01
+R0251,Lahore,Fast Food,2,2024-03-21
+R0252,Lahore,Chinese,2,2024-08-24
+R0253,Lahore,Fast Food,1,2023-11-20
+R0254,Lahore,BBQ,3,2025-03-01
+R0255,Lahore,Healthy,1,2024-12-04
+R0256,Lahore,BBQ,1,2023-03-26
+R0257,Lahore,Desi,1,2024-06-13
+R0258,Lahore,BBQ,3,2025-03-21
+R0259,Lahore,Cafe,2,2024-06-04
+R0260,Lahore,Fast Food,1,2023-08-20
+R0261,Lahore,Fast Food,2,2024-03-25
+R0262,Lahore,Chinese,1,2024-03-21
+R0263,Lahore,Desi,2,2025-01-05
+R0264,Lahore,Healthy,3,2023-10-02
+R0265,Lahore,Pizza,2,2024-06-02
+R0266,Lahore,Chinese,1,2025-02-01
+R0267,Lahore,Fast Food,1,2025-03-01
+R0268,Lahore,Biryani,1,2023-01-24
+R0269,Lahore,Biryani,1,2024-09-16
+R0270,Lahore,Pizza,1,2024-08-30
+R0271,Lahore,Desi,2,2024-01-05
+R0272,Lahore,BBQ,2,2023-05-09
+R0273,Lahore,Desi,3,2024-12-12
+R0274,Lahore,Biryani,1,2025-03-11
+R0275,Lahore,Desi,3,2025-03-05
+R0276,Lahore,Desi,1,2025-03-28
+R0277,Lahore,Desi,2,2025-03-03
+R0278,Lahore,Desi,2,2023-04-01
+R0279,Lahore,Fast Food,1,2023-12-12
+R0280,Lahore,Chinese,1,2024-06-04
+R0281,Lahore,Desi,2,2024-11-18
+R0282,Lahore,Fast Food,1,2023-06-02
+R0283,Lahore,Chinese,3,2024-11-16
+R0284,Lahore,Biryani,1,2023-02-04
+R0285,Lahore,Fast Food,2,2023-02-28
+R0286,Lahore,Desi,2,2025-02-20
+R0287,Lahore,Desi,3,2024-07-24
+R0288,Lahore,Desi,1,2024-05-02
+R0289,Lahore,Pizza,1,2023-03-18
+R0290,Lahore,Fast Food,1,2024-12-13
+R0291,Lahore,Desi,3,2024-07-07
+R0292,Lahore,Biryani,2,2023-11-07
+R0293,Lahore,BBQ,2,2024-08-28
+R0294,Lahore,BBQ,1,2024-04-11
+R0295,Lahore,Fast Food,3,2025-01-18
+R0296,Lahore,BBQ,1,2023-05-20
+R0297,Lahore,Chinese,1,2025-03-27
+R0298,Lahore,Healthy,2,2023-03-18
+R0299,Lahore,Desi,2,2024-07-23
+R0300,Lahore,Chinese,2,2023-05-05
+R0301,Lahore,Biryani,1,2023-10-13
+R0302,Lahore,Fast Food,3,2024-01-10
+R0303,Lahore,Biryani,1,2023-03-17
+R0304,Lahore,Fast Food,3,2024-09-12
+R0305,Lahore,Biryani,2,2024-04-29
+R0306,Lahore,Chinese,2,2025-01-19
+R0307,Lahore,BBQ,3,2025-03-02
+R0308,Lahore,Biryani,2,2024-12-02
+R0309,Lahore,Healthy,2,2024-12-07
+R0310,Lahore,Pizza,1,2023-11-12
+R0311,Lahore,Desi,1,2023-08-22
+R0312,Lahore,Fast Food,1,2024-06-29
+R0313,Lahore,Fast Food,1,2025-03-12
+R0314,Lahore,BBQ,2,2023-10-19
+R0315,Lahore,Biryani,1,2025-04-16
+R0316,Lahore,Healthy,2,2023-05-11
+R0317,Lahore,Chinese,1,2023-06-16
+R0318,Lahore,Pizza,1,2025-06-16
+R0319,Lahore,Healthy,1,2023-01-17
+R0320,Lahore,Desi,3,2023-08-02
+R0321,Karachi,Desi,1,2025-02-05
+R0322,Karachi,Fast Food,2,2025-04-03
+R0323,Karachi,BBQ,1,2024-05-07
+R0324,Karachi,Biryani,2,2024-04-07
+R0325,Karachi,Biryani,2,2023-07-02
+R0326,Karachi,Chinese,2,2023-06-14
+R0327,Karachi,Pizza,2,2024-09-07
+R0328,Karachi,Fast Food,1,2024-08-30
+R0329,Karachi,Cafe,2,2024-09-10
+R0330,Karachi,Cafe,2,2025-04-22
+R0331,Karachi,Healthy,1,2023-12-01
+R0332,Karachi,BBQ,1,2024-07-12
+R0333,Karachi,BBQ,1,2025-01-22
+R0334,Karachi,Desi,1,2023-12-18
+R0335,Karachi,Fast Food,3,2023-12-30
+R0336,Karachi,BBQ,1,2024-01-27
+R0337,Karachi,Biryani,2,2023-12-20
+R0338,Karachi,Pizza,2,2024-02-16
+R0339,Karachi,Healthy,3,2025-02-09
+R0340,Karachi,Pizza,1,2023-04-29
+R0341,Karachi,Chinese,2,2025-02-15
+R0342,Karachi,Pizza,1,2024-07-07
+R0343,Karachi,Fast Food,1,2025-03-09
+R0344,Karachi,Desi,1,2024-03-05
+R0345,Karachi,Biryani,2,2024-01-31
+R0346,Karachi,Chinese,1,2023-07-01
+R0347,Karachi,Desi,1,2023-01-14
+R0348,Karachi,Fast Food,2,2023-02-28
+R0349,Karachi,Chinese,2,2024-05-22
+R0350,Karachi,Pizza,2,2023-12-18
+R0351,Karachi,Desi,2,2024-08-21
+R0352,Karachi,Cafe,2,2023-12-21
+R0353,Karachi,Chinese,2,2023-02-26
+R0354,Karachi,Biryani,2,2024-03-25
+R0355,Karachi,Chinese,1,2025-02-06
+R0356,Karachi,Chinese,1,2023-08-16
+R0357,Karachi,Fast Food,1,2023-12-08
+R0358,Karachi,Cafe,2,2025-03-14
+R0359,Karachi,BBQ,1,2025-01-05
+R0360,Karachi,Desi,2,2025-05-11
+R0361,Karachi,Desi,1,2025-01-20
+R0362,Karachi,Biryani,3,2023-09-17
+R0363,Karachi,Healthy,2,2025-04-23
+R0364,Karachi,Cafe,3,2023-09-25
+R0365,Karachi,Desi,2,2023-08-08
+R0366,Karachi,Biryani,1,2023-11-12
+R0367,Karachi,Biryani,3,2024-06-02
+R0368,Karachi,BBQ,2,2025-05-07
+R0369,Karachi,Cafe,3,2024-09-05
+R0370,Karachi,Healthy,3,2024-08-20
+R0371,Karachi,BBQ,3,2023-06-02
+R0372,Karachi,BBQ,2,2025-03-03
+R0373,Karachi,Desi,2,2023-08-16
+R0374,Karachi,Desi,2,2023-07-29
+R0375,Karachi,Cafe,3,2023-09-10
+R0376,Karachi,Pizza,2,2023-07-29
+R0377,Karachi,Desi,2,2025-06-22
+R0378,Karachi,Healthy,2,2023-02-20
+R0379,Karachi,Chinese,2,2024-10-24
+R0380,Karachi,BBQ,1,2024-05-30
+R0381,Karachi,Fast Food,1,2025-02-11
+R0382,Karachi,Desi,1,2024-12-03
+R0383,Karachi,Chinese,2,2025-04-09
+R0384,Karachi,Biryani,2,2025-02-21
+R0385,Karachi,Pizza,1,2023-04-25
+R0386,Karachi,Pizza,1,2023-09-08
+R0387,Karachi,Pizza,1,2024-02-23
+R0388,Karachi,Fast Food,2,2024-02-06
+R0389,Karachi,Fast Food,1,2025-06-22
+R0390,Karachi,Fast Food,2,2024-11-29
+R0391,Karachi,Chinese,2,2024-11-22
+R0392,Karachi,Cafe,1,2024-05-28
+R0393,Karachi,Pizza,1,2025-05-23
+R0394,Karachi,Fast Food,2,2025-06-25
+R0395,Karachi,Healthy,3,2025-04-15
+R0396,Karachi,Healthy,2,2023-07-07
+R0397,Karachi,Desi,1,2024-05-10
+R0398,Karachi,Fast Food,2,2023-06-25
+R0399,Karachi,Fast Food,1,2025-02-16
+R0400,Karachi,Desi,1,2024-08-13
+R0401,Karachi,Fast Food,3,2025-01-09
+R0402,Karachi,Biryani,2,2023-03-14
+R0403,Karachi,Pizza,2,2024-04-16
+R0404,Karachi,Cafe,2,2024-08-23
+R0405,Karachi,Biryani,1,2024-04-02
+R0406,Karachi,Cafe,3,2024-06-29
+R0407,Karachi,Cafe,2,2024-12-04
+R0408,Karachi,Chinese,1,2025-02-13
+R0409,Karachi,Cafe,3,2025-03-18
+R0410,Karachi,Pizza,1,2024-01-24
+R0411,Karachi,BBQ,3,2023-07-24
+R0412,Karachi,Biryani,1,2023-07-07
+R0413,Karachi,Desi,2,2023-11-05
+R0414,Karachi,Fast Food,1,2023-10-10
+R0415,Karachi,Chinese,1,2023-05-09
+R0416,Karachi,Fast Food,1,2024-08-17
+R0417,Karachi,Desi,2,2023-01-14
+R0418,Karachi,Fast Food,1,2024-12-15
+R0419,Karachi,Chinese,1,2023-06-05
+R0420,Karachi,Healthy,1,2024-12-25
+R0421,Karachi,Cafe,2,2024-01-26
+R0422,Karachi,Cafe,1,2023-12-17
+R0423,Karachi,Chinese,1,2024-12-07
+R0424,Karachi,Desi,3,2023-01-28
+R0425,Karachi,Fast Food,2,2025-06-09
+R0426,Karachi,Pizza,2,2023-11-06
+R0427,Karachi,BBQ,2,2024-03-12
+R0428,Karachi,Desi,1,2024-12-08
+R0429,Karachi,Fast Food,3,2023-08-12
+R0430,Karachi,Desi,3,2024-12-20
+R0431,Karachi,Fast Food,1,2024-03-17
+R0432,Karachi,Healthy,1,2024-12-15
+R0433,Karachi,Fast Food,3,2023-08-13
+R0434,Karachi,Healthy,1,2023-02-09
+R0435,Karachi,Desi,3,2024-10-21
+R0436,Karachi,BBQ,1,2023-06-30
+R0437,Karachi,Desi,2,2023-01-15
+R0438,Karachi,Cafe,1,2024-05-10
+R0439,Karachi,Chinese,2,2023-01-26
+R0440,Karachi,Fast Food,2,2024-07-19
+R0441,Karachi,Healthy,3,2024-08-03
+R0442,Karachi,Pizza,2,2024-07-16
+R0443,Karachi,Desi,2,2023-03-19
+R0444,Karachi,Chinese,2,2023-04-18
+R0445,Karachi,Chinese,1,2024-12-10
+R0446,Karachi,Pizza,2,2024-11-23
+R0447,Karachi,Biryani,1,2024-10-27
+R0448,Karachi,Desi,1,2023-06-15
+R0449,Karachi,Chinese,2,2025-06-21
+R0450,Karachi,Desi,1,2024-04-29
+R0451,Karachi,Biryani,1,2024-10-02
+R0452,Karachi,BBQ,1,2024-11-30
+R0453,Karachi,Pizza,2,2024-02-28
+R0454,Karachi,Fast Food,2,2024-02-26
+R0455,Karachi,Chinese,1,2025-03-18
+R0456,Karachi,Cafe,1,2023-11-14
+R0457,Karachi,BBQ,1,2023-05-18
+R0458,Karachi,BBQ,1,2025-03-08
+R0459,Karachi,Fast Food,1,2024-11-14
+R0460,Karachi,Fast Food,2,2023-07-20
+R0461,Karachi,Fast Food,1,2024-01-08
+R0462,Karachi,Fast Food,2,2025-02-27
+R0463,Karachi,BBQ,2,2023-02-03
+R0464,Karachi,Pizza,1,2025-05-04
+R0465,Karachi,Fast Food,1,2023-07-03
+R0466,Karachi,Desi,2,2024-05-06
+R0467,Karachi,Desi,2,2024-09-06
+R0468,Karachi,Desi,1,2024-07-23
+R0469,Karachi,Fast Food,2,2024-03-02
+R0470,Karachi,Fast Food,2,2024-05-09
+R0471,Karachi,Desi,3,2023-08-12
+R0472,Karachi,Pizza,2,2025-04-13
+R0473,Karachi,BBQ,2,2024-01-18
+R0474,Karachi,Biryani,2,2024-02-25
+R0475,Karachi,Chinese,2,2024-12-07
+R0476,Karachi,Desi,1,2025-05-01
+R0477,Karachi,Pizza,2,2023-09-02
+R0478,Karachi,Pizza,1,2024-10-13
+R0479,Karachi,Chinese,2,2025-01-27
+R0480,Karachi,Biryani,1,2023-12-03
+R0481,Karachi,Fast Food,3,2025-01-05
+R0482,Karachi,Biryani,1,2024-09-28
+R0483,Karachi,Chinese,2,2023-12-13
+R0484,Karachi,Pizza,1,2024-06-10
+R0485,Karachi,Desi,2,2024-01-26
+R0486,Karachi,Fast Food,2,2025-01-18
+R0487,Karachi,Cafe,2,2023-03-02
+R0488,Karachi,Cafe,1,2024-06-05
+R0489,Karachi,Cafe,1,2023-08-06
+R0490,Karachi,Chinese,2,2024-05-16
+R0491,Karachi,Pizza,1,2024-05-18
+R0492,Karachi,Pizza,1,2025-04-04
+R0493,Karachi,Desi,1,2024-05-03
+R0494,Karachi,BBQ,1,2023-07-02
+R0495,Karachi,Pizza,3,2023-08-07
+R0496,Karachi,Pizza,2,2023-06-08
+R0497,Karachi,Desi,1,2023-05-26
+R0498,Karachi,Desi,2,2024-02-23
+R0499,Karachi,Healthy,2,2024-12-09
+R0500,Karachi,Pizza,2,2025-04-28
+R0501,Karachi,Chinese,2,2024-04-19
+R0502,Karachi,Desi,2,2025-01-27
+R0503,Karachi,Fast Food,2,2023-05-25
+R0504,Karachi,Desi,2,2023-03-31
+R0505,Karachi,Pizza,2,2023-10-07
+R0506,Karachi,BBQ,1,2025-01-10
+R0507,Karachi,Healthy,1,2024-01-09
+R0508,Karachi,Desi,1,2025-01-26
+R0509,Karachi,BBQ,2,2023-06-03
+R0510,Karachi,Fast Food,1,2024-04-13
+R0511,Karachi,BBQ,2,2024-11-04
+R0512,Karachi,BBQ,2,2024-12-28
+R0513,Karachi,Chinese,2,2024-03-12
+R0514,Karachi,Pizza,2,2024-02-02
+R0515,Karachi,Desi,1,2023-06-07
+R0516,Karachi,Desi,1,2024-01-16
+R0517,Karachi,Desi,2,2023-06-23
+R0518,Karachi,Desi,2,2024-09-20
+R0519,Karachi,BBQ,1,2025-01-31
+R0520,Karachi,Fast Food,1,2023-11-09
+R0521,Karachi,Fast Food,1,2025-05-12
+R0522,Karachi,Desi,2,2023-07-17
+R0523,Karachi,Desi,3,2023-07-29
+R0524,Karachi,Biryani,2,2024-12-25
+R0525,Karachi,Cafe,1,2024-12-09
+R0526,Karachi,Biryani,1,2024-06-09
+R0527,Karachi,Desi,2,2023-05-24
+R0528,Karachi,Fast Food,2,2024-10-19
+R0529,Karachi,Fast Food,2,2023-02-16
+R0530,Karachi,Biryani,1,2023-03-10
+R0531,Karachi,Pizza,1,2024-04-13
+R0532,Karachi,Desi,3,2024-03-31
+R0533,Karachi,BBQ,1,2023-08-01
+R0534,Karachi,Chinese,2,2023-04-14
+R0535,Karachi,Cafe,1,2024-09-07
+R0536,Karachi,Cafe,1,2024-01-30
+R0537,Karachi,Fast Food,1,2023-04-17
+R0538,Karachi,Fast Food,1,2024-05-02
+R0539,Karachi,BBQ,2,2025-04-01
+R0540,Karachi,BBQ,1,2024-10-05
+R0541,Karachi,Desi,2,2024-11-01
+R0542,Karachi,Pizza,2,2023-03-28
+R0543,Karachi,Desi,2,2023-09-07
+R0544,Karachi,Healthy,1,2023-02-06
+R0545,Karachi,Desi,1,2023-05-19
+R0546,Karachi,Healthy,1,2025-04-27
+R0547,Karachi,Fast Food,3,2024-11-05
+R0548,Karachi,Chinese,1,2023-02-24
+R0549,Karachi,Chinese,1,2023-10-18
+R0550,Karachi,Pizza,1,2025-04-15
+R0551,Karachi,BBQ,3,2023-04-30
+R0552,Karachi,Biryani,1,2025-06-04
+R0553,Karachi,Chinese,1,2023-03-13
+R0554,Karachi,Chinese,3,2024-04-17
+R0555,Karachi,Desi,2,2024-04-30
+R0556,Karachi,Pizza,3,2023-12-15
+R0557,Karachi,Pizza,2,2025-02-13
+R0558,Karachi,Fast Food,3,2025-05-15
+R0559,Karachi,Biryani,1,2023-07-29
+R0560,Karachi,Biryani,2,2023-12-26
+R0561,Karachi,Desi,1,2024-02-17
+R0562,Karachi,Cafe,1,2023-12-13
+R0563,Karachi,Chinese,3,2025-04-03
+R0564,Karachi,Desi,1,2024-04-20
+R0565,Karachi,Desi,2,2024-11-05
+R0566,Karachi,Pizza,1,2024-05-15
+R0567,Karachi,Biryani,1,2024-06-01
+R0568,Karachi,Fast Food,3,2023-10-15
+R0569,Karachi,Pizza,1,2023-03-01
+R0570,Karachi,BBQ,1,2023-08-17
+R0571,Karachi,Chinese,1,2024-11-20
+R0572,Karachi,Desi,2,2024-07-20
+R0573,Karachi,Desi,1,2025-04-17
+R0574,Karachi,Desi,2,2024-05-01
+R0575,Karachi,Fast Food,1,2025-05-18
+R0576,Karachi,Cafe,2,2025-02-21
+R0577,Karachi,Desi,3,2023-07-15
+R0578,Karachi,Desi,2,2023-05-30
+R0579,Karachi,Pizza,1,2024-08-14
+R0580,Karachi,Pizza,1,2024-05-27
+R0581,Karachi,BBQ,2,2025-06-26
+R0582,Karachi,Biryani,1,2025-02-24
+R0583,Karachi,Desi,3,2023-10-22
+R0584,Karachi,Biryani,2,2025-02-17
+R0585,Karachi,Fast Food,2,2023-05-29
+R0586,Karachi,Cafe,2,2023-06-17
+R0587,Karachi,Biryani,3,2025-06-01
+R0588,Karachi,Chinese,1,2023-06-13
+R0589,Karachi,BBQ,1,2025-02-11
+R0590,Karachi,Fast Food,1,2025-05-17
+R0591,Karachi,Fast Food,1,2025-05-01
+R0592,Karachi,BBQ,2,2024-05-09
+R0593,Karachi,Desi,3,2024-06-07
+R0594,Karachi,Desi,1,2024-06-01
+R0595,Karachi,Desi,2,2025-03-24
+R0596,Karachi,Cafe,1,2025-01-12
+R0597,Karachi,Chinese,1,2023-09-22
+R0598,Karachi,Cafe,1,2024-10-25
+R0599,Karachi,Cafe,2,2023-03-30
+R0600,Karachi,BBQ,2,2023-09-23
+R0601,Karachi,Chinese,1,2023-10-07
+R0602,Karachi,Biryani,2,2023-02-21
+R0603,Karachi,Desi,2,2025-05-03
+R0604,Karachi,Fast Food,1,2024-01-29
+R0605,Karachi,BBQ,3,2025-06-02
+R0606,Karachi,Desi,1,2025-01-07
+R0607,Karachi,Fast Food,1,2023-11-06
+R0608,Karachi,Desi,2,2025-05-31
+R0609,Karachi,Cafe,3,2024-09-30
+R0610,Karachi,Chinese,2,2025-03-27
+R0611,Karachi,Desi,3,2024-03-04
+R0612,Karachi,BBQ,3,2023-03-09
+R0613,Karachi,Chinese,1,2024-03-27
+R0614,Karachi,Pizza,1,2025-02-15
+R0615,Karachi,BBQ,2,2024-05-07
+R0616,Karachi,Biryani,1,2023-12-20
+R0617,Karachi,BBQ,1,2023-08-30
+R0618,Karachi,Pizza,1,2023-06-07
+R0619,Karachi,Desi,1,2025-03-11
+R0620,Karachi,Fast Food,2,2024-12-31
+R0621,Karachi,Fast Food,1,2023-05-08
+R0622,Karachi,Biryani,2,2024-03-12
+R0623,Karachi,Biryani,3,2024-02-13
+R0624,Karachi,BBQ,3,2023-08-24
+R0625,Karachi,Pizza,2,2024-03-04
+R0626,Karachi,Cafe,1,2023-04-25
+R0627,Karachi,Desi,2,2023-12-21
+R0628,Karachi,BBQ,1,2023-07-15
+R0629,Karachi,Desi,2,2025-06-29
+R0630,Karachi,Desi,2,2023-01-17
+R0631,Karachi,Chinese,1,2024-10-13
+R0632,Karachi,Healthy,3,2023-07-05
+R0633,Karachi,Pizza,1,2024-11-27
+R0634,Karachi,Pizza,3,2023-01-18
+R0635,Karachi,Desi,2,2024-03-15
+R0636,Karachi,Desi,2,2023-02-08
+R0637,Karachi,Desi,1,2024-05-31
+R0638,Karachi,Pizza,2,2024-10-23
+R0639,Karachi,Pizza,1,2025-02-07
+R0640,Karachi,BBQ,2,2024-01-30
+R0641,Karachi,Cafe,1,2023-08-25
+R0642,Karachi,Biryani,3,2023-01-16
+R0643,Karachi,Pizza,3,2024-06-26
+R0644,Karachi,Fast Food,1,2024-04-02
+R0645,Karachi,Biryani,1,2024-11-11
+R0646,Karachi,Biryani,2,2023-04-21
+R0647,Karachi,BBQ,3,2023-02-23
+R0648,Karachi,Chinese,2,2024-01-20
+R0649,Karachi,Desi,2,2025-04-10
+R0650,Karachi,Desi,2,2024-04-13
+R0651,Karachi,Fast Food,1,2024-12-21
+R0652,Karachi,Healthy,1,2024-10-28
+R0653,Karachi,Fast Food,1,2024-05-10
+R0654,Karachi,Biryani,2,2025-04-10
+R0655,Karachi,Pizza,3,2024-01-29
+R0656,Karachi,Desi,2,2023-09-21
+R0657,Karachi,Pizza,1,2025-01-13
+R0658,Karachi,Healthy,2,2023-02-02
+R0659,Karachi,Fast Food,2,2024-02-10
+R0660,Karachi,BBQ,2,2024-04-28
+R0661,Islamabad,Biryani,2,2023-06-07
+R0662,Islamabad,BBQ,3,2024-01-03
+R0663,Islamabad,BBQ,1,2024-09-09
+R0664,Islamabad,Biryani,1,2023-09-06
+R0665,Islamabad,Biryani,2,2024-03-26
+R0666,Islamabad,Desi,1,2024-08-18
+R0667,Islamabad,Fast Food,1,2023-08-20
+R0668,Islamabad,Fast Food,1,2025-02-10
+R0669,Islamabad,Biryani,2,2025-02-12
+R0670,Islamabad,Desi,1,2023-07-24
+R0671,Islamabad,Fast Food,1,2024-02-24
+R0672,Islamabad,Chinese,2,2023-12-29
+R0673,Islamabad,BBQ,1,2024-03-25
+R0674,Islamabad,Desi,2,2024-06-21
+R0675,Islamabad,Desi,1,2025-01-26
+R0676,Islamabad,BBQ,1,2024-08-08
+R0677,Islamabad,Pizza,2,2023-09-02
+R0678,Islamabad,Biryani,2,2024-08-21
+R0679,Islamabad,Desi,2,2024-07-04
+R0680,Islamabad,Fast Food,1,2023-03-17
+R0681,Islamabad,Biryani,2,2024-01-20
+R0682,Islamabad,Pizza,2,2025-03-02
+R0683,Islamabad,Biryani,1,2024-09-05
+R0684,Islamabad,Fast Food,2,2023-04-12
+R0685,Islamabad,Biryani,3,2024-06-24
+R0686,Islamabad,Cafe,1,2023-08-09
+R0687,Islamabad,BBQ,2,2023-10-31
+R0688,Islamabad,Fast Food,2,2023-09-04
+R0689,Islamabad,Desi,2,2024-11-13
+R0690,Islamabad,Fast Food,3,2025-01-15
+R0691,Islamabad,BBQ,2,2023-09-19
+R0692,Islamabad,Pizza,1,2023-01-20
+R0693,Islamabad,Fast Food,3,2024-05-22
+R0694,Islamabad,Desi,3,2025-05-28
+R0695,Islamabad,Cafe,1,2023-01-30
+R0696,Islamabad,Desi,2,2025-06-23
+R0697,Islamabad,Fast Food,1,2023-02-20
+R0698,Islamabad,BBQ,3,2024-11-19
+R0699,Islamabad,Biryani,2,2023-01-25
+R0700,Islamabad,Cafe,2,2023-10-05
+R0701,Islamabad,Fast Food,1,2023-04-21
+R0702,Islamabad,Desi,2,2025-03-25
+R0703,Islamabad,Biryani,2,2024-10-27
+R0704,Islamabad,Biryani,2,2023-12-02
+R0705,Islamabad,Cafe,2,2025-04-11
+R0706,Islamabad,Desi,2,2024-03-19
+R0707,Islamabad,Healthy,1,2024-11-28
+R0708,Islamabad,Fast Food,3,2025-01-01
+R0709,Islamabad,Cafe,2,2024-04-08
+R0710,Islamabad,Fast Food,1,2025-05-16
+R0711,Islamabad,Cafe,2,2024-08-16
+R0712,Islamabad,Biryani,2,2025-02-08
+R0713,Islamabad,Biryani,2,2024-03-04
+R0714,Islamabad,Chinese,1,2025-06-24
+R0715,Islamabad,Desi,1,2023-12-23
+R0716,Islamabad,Cafe,3,2023-08-10
+R0717,Islamabad,Biryani,2,2023-12-12
+R0718,Islamabad,Fast Food,1,2025-06-01
+R0719,Islamabad,Pizza,2,2025-04-24
+R0720,Islamabad,Chinese,1,2025-02-21
+R0721,Islamabad,Desi,1,2024-12-02
+R0722,Islamabad,Desi,3,2023-03-12
+R0723,Islamabad,Biryani,3,2023-04-14
+R0724,Islamabad,Fast Food,2,2023-09-10
+R0725,Islamabad,Healthy,2,2025-03-14
+R0726,Islamabad,Fast Food,3,2025-06-03
+R0727,Islamabad,Fast Food,1,2025-03-05
+R0728,Islamabad,Desi,2,2024-02-01
+R0729,Islamabad,BBQ,2,2023-10-25
+R0730,Islamabad,Chinese,2,2024-09-29
+R0731,Islamabad,Desi,1,2024-08-13
+R0732,Islamabad,Healthy,1,2025-04-13
+R0733,Islamabad,Healthy,1,2024-03-16
+R0734,Islamabad,Pizza,1,2024-04-18
+R0735,Islamabad,Desi,2,2024-02-13
+R0736,Islamabad,Desi,2,2024-12-04
+R0737,Islamabad,Desi,1,2024-01-01
+R0738,Islamabad,Fast Food,3,2025-02-02
+R0739,Islamabad,BBQ,1,2023-02-06
+R0740,Islamabad,Fast Food,1,2024-09-06
+R0741,Islamabad,Healthy,2,2025-01-13
+R0742,Islamabad,Pizza,1,2023-05-03
+R0743,Islamabad,Cafe,1,2025-06-28
+R0744,Islamabad,BBQ,3,2023-03-26
+R0745,Islamabad,BBQ,2,2024-02-04
+R0746,Islamabad,Chinese,2,2023-03-30
+R0747,Islamabad,Desi,1,2025-06-29
+R0748,Islamabad,Healthy,2,2024-06-06
+R0749,Islamabad,Desi,2,2025-02-01
+R0750,Islamabad,Cafe,1,2025-05-04
+R0751,Islamabad,Biryani,2,2025-03-05
+R0752,Islamabad,Cafe,1,2023-12-17
+R0753,Islamabad,Desi,1,2025-02-24
+R0754,Islamabad,Desi,1,2023-06-13
+R0755,Islamabad,Desi,3,2023-09-11
+R0756,Islamabad,Desi,1,2024-08-04
+R0757,Islamabad,Biryani,2,2023-06-29
+R0758,Islamabad,BBQ,1,2024-05-29
+R0759,Islamabad,Fast Food,3,2025-05-12
+R0760,Islamabad,BBQ,2,2025-01-17
+R0761,Islamabad,Chinese,1,2024-10-03
+R0762,Islamabad,Biryani,2,2024-03-28
+R0763,Islamabad,Pizza,3,2023-09-06
+R0764,Islamabad,Desi,1,2025-06-02
+R0765,Islamabad,BBQ,2,2024-04-03
+R0766,Islamabad,Fast Food,3,2023-02-19
+R0767,Islamabad,Biryani,1,2024-09-14
+R0768,Islamabad,Desi,3,2025-03-15
+R0769,Islamabad,BBQ,1,2025-06-25
+R0770,Islamabad,Fast Food,1,2024-11-22
+R0771,Islamabad,Desi,2,2024-02-01
+R0772,Islamabad,Healthy,1,2023-09-16
+R0773,Islamabad,Fast Food,1,2023-03-03
+R0774,Islamabad,BBQ,1,2023-05-08
+R0775,Islamabad,Chinese,1,2025-06-14
+R0776,Islamabad,Fast Food,2,2023-01-20
+R0777,Islamabad,BBQ,1,2023-07-16
+R0778,Islamabad,Pizza,2,2023-12-08
+R0779,Islamabad,Fast Food,2,2023-03-26
+R0780,Islamabad,Pizza,3,2023-08-24
+R0781,Islamabad,Desi,2,2023-08-22
+R0782,Islamabad,Chinese,1,2025-04-02
+R0783,Islamabad,Fast Food,2,2024-05-01
+R0784,Islamabad,Desi,1,2024-06-01
+R0785,Islamabad,Biryani,1,2024-03-07
+R0786,Islamabad,Fast Food,1,2023-10-24
+R0787,Islamabad,Fast Food,1,2023-01-29
+R0788,Islamabad,BBQ,2,2023-07-24
+R0789,Islamabad,BBQ,2,2025-01-31
+R0790,Islamabad,Healthy,1,2025-03-02
+R0791,Islamabad,Pizza,1,2024-12-16
+R0792,Islamabad,Biryani,1,2024-02-07
+R0793,Islamabad,Desi,3,2023-10-09
+R0794,Islamabad,Pizza,2,2025-06-27
+R0795,Islamabad,Biryani,1,2023-03-14
+R0796,Islamabad,Biryani,1,2023-06-14
+R0797,Islamabad,Desi,1,2023-12-04
+R0798,Islamabad,Desi,3,2025-06-03
+R0799,Islamabad,Pizza,2,2023-08-13
+R0800,Islamabad,Desi,2,2024-08-13
+R0801,Islamabad,Fast Food,1,2023-04-05
+R0802,Islamabad,Biryani,1,2024-09-23
+R0803,Islamabad,BBQ,1,2023-05-28
+R0804,Islamabad,Cafe,2,2025-03-31
+R0805,Islamabad,Biryani,1,2024-05-07
+R0806,Islamabad,Desi,1,2024-01-21
+R0807,Islamabad,Desi,2,2024-05-29
+R0808,Islamabad,Pizza,1,2023-06-15
+R0809,Islamabad,Chinese,3,2023-07-30
+R0810,Islamabad,Fast Food,3,2025-01-06
+R0811,Islamabad,Fast Food,1,2023-06-19
+R0812,Islamabad,Chinese,2,2024-11-29
+R0813,Islamabad,Desi,1,2023-02-15
+R0814,Islamabad,Biryani,1,2023-06-06
+R0815,Islamabad,Cafe,1,2023-06-09
+R0816,Islamabad,Pizza,3,2024-10-07
+R0817,Islamabad,Chinese,2,2024-05-24
+R0818,Islamabad,Fast Food,3,2024-03-12
+R0819,Islamabad,BBQ,3,2025-03-14
+R0820,Islamabad,Biryani,2,2024-07-17
+R0821,Islamabad,Chinese,1,2024-12-23
+R0822,Islamabad,Chinese,1,2023-05-03
+R0823,Islamabad,Desi,3,2025-01-13
+R0824,Islamabad,Desi,2,2023-01-28
+R0825,Islamabad,BBQ,3,2023-11-14
+R0826,Islamabad,Biryani,1,2024-09-23
+R0827,Islamabad,Cafe,2,2025-03-25
+R0828,Islamabad,Chinese,3,2024-10-12
+R0829,Islamabad,Fast Food,3,2025-04-14
+R0830,Islamabad,Desi,2,2023-12-30
+R0831,Peshawar,Pizza,2,2024-08-08
+R0832,Peshawar,Fast Food,2,2023-05-09
+R0833,Peshawar,Cafe,1,2024-04-23
+R0834,Peshawar,Chinese,2,2025-03-05
+R0835,Peshawar,BBQ,3,2024-01-29
+R0836,Peshawar,Pizza,3,2023-10-15
+R0837,Peshawar,Healthy,1,2024-01-27
+R0838,Peshawar,Chinese,3,2023-05-01
+R0839,Peshawar,Desi,2,2024-05-22
+R0840,Peshawar,Desi,3,2024-11-26
+R0841,Peshawar,Desi,2,2024-11-03
+R0842,Peshawar,BBQ,1,2023-07-20
+R0843,Peshawar,Fast Food,2,2025-03-10
+R0844,Peshawar,Desi,1,2023-10-22
+R0845,Peshawar,Fast Food,2,2024-01-26
+R0846,Peshawar,Biryani,2,2023-03-26
+R0847,Peshawar,Biryani,1,2023-11-07
+R0848,Peshawar,Fast Food,2,2023-06-03
+R0849,Peshawar,Desi,1,2024-07-02
+R0850,Peshawar,Chinese,1,2023-12-23
+R0851,Peshawar,Biryani,3,2024-08-25
+R0852,Peshawar,BBQ,2,2023-11-29
+R0853,Peshawar,BBQ,2,2025-06-19
+R0854,Peshawar,Fast Food,2,2025-01-25
+R0855,Peshawar,Chinese,2,2024-10-21
+R0856,Peshawar,Chinese,1,2024-12-20
+R0857,Peshawar,Biryani,2,2024-03-20
+R0858,Peshawar,BBQ,1,2023-02-05
+R0859,Peshawar,Pizza,1,2025-03-17
+R0860,Peshawar,Cafe,1,2024-11-11
+R0861,Peshawar,Chinese,1,2025-06-21
+R0862,Peshawar,Desi,2,2024-02-11
+R0863,Peshawar,Pizza,2,2023-10-01
+R0864,Peshawar,Healthy,1,2023-11-23
+R0865,Peshawar,Chinese,1,2024-07-01
+R0866,Peshawar,Pizza,1,2025-03-03
+R0867,Peshawar,Desi,3,2024-09-02
+R0868,Peshawar,Fast Food,3,2024-09-17
+R0869,Peshawar,Biryani,1,2023-03-18
+R0870,Peshawar,Chinese,3,2024-01-05
+R0871,Peshawar,Biryani,2,2024-08-06
+R0872,Peshawar,Fast Food,1,2023-03-24
+R0873,Peshawar,Fast Food,1,2023-07-15
+R0874,Peshawar,Pizza,1,2024-04-14
+R0875,Peshawar,Healthy,1,2023-08-09
+R0876,Peshawar,Desi,3,2024-12-15
+R0877,Peshawar,Biryani,1,2025-03-22
+R0878,Peshawar,Chinese,3,2024-04-15
+R0879,Peshawar,Desi,2,2023-08-27
+R0880,Peshawar,Fast Food,2,2024-03-17
+R0881,Peshawar,Cafe,2,2025-03-11
+R0882,Peshawar,Desi,1,2024-03-13
+R0883,Peshawar,Chinese,2,2023-05-22
+R0884,Peshawar,Pizza,1,2023-05-04
+R0885,Peshawar,Biryani,1,2025-06-12
+R0886,Peshawar,Desi,1,2024-05-08
+R0887,Peshawar,Desi,3,2024-01-08
+R0888,Peshawar,Fast Food,2,2024-09-17
+R0889,Peshawar,BBQ,2,2025-04-01
+R0890,Peshawar,Chinese,2,2023-01-16
+R0891,Peshawar,Desi,1,2023-09-28
+R0892,Peshawar,BBQ,1,2025-04-26
+R0893,Peshawar,Pizza,3,2023-12-29
+R0894,Peshawar,Fast Food,1,2024-05-06
+R0895,Peshawar,Healthy,1,2025-04-23
+R0896,Peshawar,Desi,2,2024-12-04
+R0897,Peshawar,Chinese,1,2024-06-20
+R0898,Peshawar,BBQ,3,2024-01-29
+R0899,Peshawar,Desi,2,2024-12-21
+R0900,Peshawar,Desi,2,2023-06-25
+R0901,Peshawar,Biryani,1,2023-07-26
+R0902,Peshawar,BBQ,1,2024-06-24
+R0903,Peshawar,Fast Food,1,2023-08-12
+R0904,Peshawar,Biryani,2,2025-02-13
+R0905,Peshawar,BBQ,2,2025-06-25
+R0906,Peshawar,Desi,2,2025-04-13
+R0907,Peshawar,Biryani,1,2025-05-18
+R0908,Peshawar,Biryani,2,2024-02-03
+R0909,Peshawar,Healthy,1,2024-12-17
+R0910,Peshawar,Fast Food,1,2023-08-31
+R0911,Peshawar,Pizza,3,2025-03-06
+R0912,Peshawar,Desi,2,2024-11-07
+R0913,Peshawar,BBQ,1,2025-01-11
+R0914,Peshawar,Desi,1,2024-11-16
+R0915,Peshawar,Desi,1,2024-03-10
+R0916,Peshawar,Pizza,2,2025-02-02
+R0917,Peshawar,Desi,3,2023-03-18
+R0918,Peshawar,Cafe,1,2023-02-18
+R0919,Peshawar,BBQ,2,2023-06-16
+R0920,Peshawar,Pizza,1,2023-08-27

@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.zip
+DAV_Assignment1_Final (1).pdf
+chart_clinic_helpers (1).py
+ai_log.md

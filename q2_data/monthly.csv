@@ -1,0 +1,109 @@
+unit,period,value,status
+Peshawar City,1,2.3,Within limit
+Peshawar City,2,2.6,Within limit
+Peshawar City,3,3.0,Within limit
+Peshawar City,4,3.47,Within limit
+Peshawar City,5,3.93,Within limit
+Peshawar City,6,4.44,Above limit
+Peshawar City,7,4.8,Above limit
+Peshawar City,8,4.52,Above limit
+Peshawar City,9,4.02,Above limit
+Peshawar City,10,3.59,Within limit
+Peshawar City,11,2.61,Within limit
+Peshawar City,12,2.7,Within limit
+Mardan,1,3.37,Within limit
+Mardan,2,4.2,Above limit
+Mardan,3,4.84,Above limit
+Mardan,4,5.53,Above limit
+Mardan,5,6.33,High
+Mardan,6,6.65,High
+Mardan,7,6.36,High
+Mardan,8,5.56,Above limit
+Mardan,9,4.86,Above limit
+Mardan,10,4.22,Above limit
+Mardan,11,3.51,Within limit
+Mardan,12,3.37,Within limit
+Dera Ismail Khan,1,11.08,Severe
+Dera Ismail Khan,2,10.3,Severe
+Dera Ismail Khan,3,9.13,Severe
+Dera Ismail Khan,4,8.19,High
+Dera Ismail Khan,5,7.35,High
+Dera Ismail Khan,6,7.03,High
+Dera Ismail Khan,7,7.33,High
+Dera Ismail Khan,8,7.98,High
+Dera Ismail Khan,9,9.31,Severe
+Dera Ismail Khan,10,10.18,Severe
+Dera Ismail Khan,11,10.95,Severe
+Dera Ismail Khan,12,11.6,Severe
+Nowshera,1,2.97,Within limit
+Nowshera,2,3.01,Within limit
+Nowshera,3,3.73,Within limit
+Nowshera,4,4.51,Above limit
+Nowshera,5,5.24,Above limit
+Nowshera,6,5.76,Above limit
+Nowshera,7,5.79,Above limit
+Nowshera,8,5.73,Above limit
+Nowshera,9,5.02,Above limit
+Nowshera,10,4.42,Above limit
+Nowshera,11,3.83,Within limit
+Nowshera,12,2.79,Within limit
+Charsadda,1,3.7,Within limit
+Charsadda,2,4.59,Above limit
+Charsadda,3,5.15,Above limit
+Charsadda,4,6.21,High
+Charsadda,5,6.85,High
+Charsadda,6,7.26,High
+Charsadda,7,6.76,High
+Charsadda,8,5.95,Above limit
+Charsadda,9,5.16,Above limit
+Charsadda,10,4.48,Above limit
+Charsadda,11,3.8,Within limit
+Charsadda,12,3.71,Within limit
+Bannu,1,10.73,Severe
+Bannu,2,10.32,Severe
+Bannu,3,9.55,Severe
+Bannu,4,8.65,High
+Bannu,5,7.7,High
+Bannu,6,6.83,High
+Bannu,7,6.66,High
+Bannu,8,6.85,High
+Bannu,9,7.27,High
+Bannu,10,8.74,High
+Bannu,11,9.49,Severe
+Bannu,12,10.41,Severe
+Swabi,1,4.57,Above limit
+Swabi,2,4.8,Above limit
+Swabi,3,5.57,Above limit
+Swabi,4,6.28,High
+Swabi,5,7.26,High
+Swabi,6,8.09,High
+Swabi,7,8.2,High
+Swabi,8,7.89,High
+Swabi,9,7.3,High
+Swabi,10,6.31,High
+Swabi,11,5.72,Above limit
+Swabi,12,4.81,Above limit
+Kohat,1,5.36,Above limit
+Kohat,2,6.02,High
+Kohat,3,7.22,High
+Kohat,4,8.03,High
+Kohat,5,8.82,High
+Kohat,6,8.92,High
+Kohat,7,8.79,High
+Kohat,8,8.12,High
+Kohat,9,7.15,High
+Kohat,10,6.18,High
+Kohat,11,5.41,Above limit
+Kohat,12,5.18,Above limit
+Hayatabad,1,1.64,Within limit
+Hayatabad,2,2.06,Within limit
+Hayatabad,3,2.38,Within limit
+Hayatabad,4,2.8,Within limit
+Hayatabad,5,3.24,Within limit
+Hayatabad,6,3.55,Within limit
+Hayatabad,7,3.6,Within limit
+Hayatabad,8,3.7,Within limit
+Hayatabad,9,3.4,Within limit
+Hayatabad,10,2.99,Within limit
+Hayatabad,11,2.47,Within limit
+Hayatabad,12,1.77,Within limit
