@@ -90,6 +90,7 @@ q2_chart_clinic.ipynb    dashboard critique and rebuild
 chart_clinic_helpers.py  helper module supplied with the assignment
 q2_data/, q2_figures/    simulated data and the dashboards
 data/                    the four input files
+LICENSE                    MIT, code only
 ```
 
 ## Tech stack
@@ -98,4 +99,4 @@ Python, pandas, NumPy, SciPy, statsmodels, Matplotlib, seaborn, Plotly, Jupyter.
 
 ## My role and contact
 
-Individual assignment: the analysis, charts and memo are mine. The data for part 1 and `chart_clinic_helpers.py` were supplied with the course. No licence file is included. Contact: [github.com/abdullahwaheed0112](https://github.com/abdullahwaheed0112).
+Individual assignment: the analysis, charts and memo are mine. The data for part 1 and `chart_clinic_helpers.py` were supplied with the course. My code is under the [MIT licence](LICENSE); it does not cover the course data or `chart_clinic_helpers.py`. Contact: [github.com/abdullahwaheed0112](https://github.com/abdullahwaheed0112).
