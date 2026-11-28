@@ -1,8 +1,15 @@
 # QuickBite delivery analysis: three budget proposals tested against 192,608 orders
 
-An analysis of a year of food-delivery orders in four Pakistani cities. None of the three proposals on the table (triple promo spending, hire 30% more riders in Lahore, call the v5.0 app release a success) is supported by the data. A second part rebuilds a misleading dashboard into an accessible one.
+**None of the three proposals is supported by the data; two cheaper actions are.**
 
-Data Analysis and Visualization (DAV) course assignment, individual work. QuickBite and the power company in part 2 are case-study clients.
+| | |
+|---|---|
+| **Problem** | Leadership wants to triple promo spending, hire 30% more riders in one city and declare an app release a success. |
+| **Solution** | Fixed eight data-quality faults, compared like with like inside each city, traced failures to app builds and wrote a two-page board memo. |
+| **Result** | **Promo orders rate lower within every city (a Simpson's paradox); Lahore's delays come from distance; one Android release raised cancellations from 3.4% to 9.5%.** Recommended fatigue-aware dispatch and staged releases. |
+| **My role** | Individual course assignment (Data Analysis and Visualization); case-study company and course data. |
+
+![Promo ratings reverse within every city](q1_figures/memo_1_promo_simpson.png)
 
 ## Problem
 
@@ -39,8 +46,6 @@ Part 2 uses **simulated** load-shedding data for nine grid areas, generated in t
 | "Discounts make customers happier" | Contradicted | Nationally promo orders rate higher (4.12 vs 3.95), but within each of the four cities they rate 0.10 to 0.13 stars lower; city-adjusted gap -0.11 (95% CI -0.12 to -0.10) |
 | "Hire 30% more riders in Lahore" | Contradicted | Lahore's longer deliveries come from distance (5.7 km vs 4.0-4.8 km); it is 5.7 min early against promises, with a similar on-time rate (77.6%) and rider speed |
 | "The v5.0 release was a success" | Contradicted | Android v5.0.0 cancelled 9.5% of orders against a 3.4% baseline from 10 April to 13 May, mostly failed payments; whether the new design is better cannot be answered from this data |
-
-![Promo ratings reverse within every city](q1_figures/memo_1_promo_simpson.png)
 
 ![Cancellation rate by app build](q1_figures/memo_6_app_release.png)
 
